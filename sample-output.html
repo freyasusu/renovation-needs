@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; max-width: 800px; margin: 0 auto; padding: 40px 20px; color: #333; line-height: 1.8; }
+  h1 { text-align: center; border-bottom: 2px solid #2c3e50; padding-bottom: 12px; margin-bottom: 30px; }
+  h2 { color: #2c3e50; border-left: 4px solid #3498db; padding-left: 12px; margin-top: 36px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  th, td { border: 1px solid #ddd; padding: 10px 14px; text-align: left; font-size: 14px; }
+  th { background: #f5f6fa; color: #2c3e50; font-weight: 600; }
+  .ref-img-section { margin: 16px 0; }
+  .ref-img-row { display: flex; gap: 16px; margin-bottom: 16px; align-items: flex-start; }
+  .ref-img-row img { width: 260px; height: 180px; object-fit: cover; border-radius: 8px; border: 1px solid #eee; }
+  .ref-img-desc { flex: 1; padding-top: 8px; }
+  .ref-img-desc .tag { display: inline-block; background: #ebf5fb; color: #2980b9; border-radius: 4px; padding: 4px 10px; font-size: 13px; margin: 4px 4px 0 0; }
+  .flow-list { background: #f9f9f9; border-radius: 8px; padding: 16px 20px; margin: 10px 0; }
+  .flow-list li { margin: 6px 0; }
+  .top5 { counter-reset: top5; list-style: none; padding: 0; }
+  .top5 li { counter-increment: top5; padding: 10px 14px; margin: 8px 0; background: #f0f7ff; border-radius: 6px; font-size: 15px; }
+  .top5 li::before { content: "TOP " counter(top5); font-weight: 700; color: #2980b9; margin-right: 10px; }
+  .pending { background: #fff8e1; border-left: 4px solid #f9a825; padding: 12px 16px; border-radius: 0 6px 6px 0; margin: 10px 0; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<h1>装修需求文档</h1>
+
+<h2>一、房屋概况</h2>
+<table>
+  <tr><th width="140">项目</th><th>信息</th></tr>
+  <tr><td>房屋类型</td><td>新房</td></tr>
+  <tr><td>面积</td><td>106㎡</td></tr>
+  <tr><td>户型</td><td>三室两厅两卫</td></tr>
+  <tr><td>楼层 / 朝向</td><td>7层 / 坐北朝南</td></tr>
+  <tr><td>城市</td><td>武汉</td></tr>
+  <tr><td>房龄</td><td>2023年交房</td></tr>
+  <tr><td>产权</td><td>普通住宅</td></tr>
+</table>
+
+<h2>二、居住者画像</h2>
+<table>
+  <tr><th width="140">项目</th><th>信息</th></tr>
+  <tr><td>家庭结构</td><td>独居，父母偶尔来住</td></tr>
+  <tr><td>年龄段</td><td>20岁</td></tr>
+  <tr><td>宠物</td><td>暂无，未来可能养</td></tr>
+  <tr><td>职业</td><td>互联网 / 996</td></tr>
+  <tr><td>生活习惯</td><td>宅家办公，e人喜欢社交</td></tr>
+  <tr><td>个人爱好</td><td>健身、跳舞、博主（在家拍摄vlog/好物分享/穿搭OOTD）</td></tr>
+  <tr><td>作息</td><td>偏熬夜，尽量控制</td></tr>
+  <tr><td>计划居住</td><td>婚前自住，长期不确定</td></tr>
+  <tr><td>小孩</td><td>不考虑</td></tr>
+</table>
+
+<h2>三、生活场景与动线</h2>
+
+<p><strong>早晨出门（9:00）</strong></p>
+<ol class="flow-list">
+  <li>卧室</li>
+  <li>→ 卫生间洗漱</li>
+  <li>→ 客厅</li>
+  <li>→ 出门</li>
+</ol>
+
+<p><strong>晚上回家（9:30）</strong></p>
+<ol class="flow-list">
+  <li>换鞋</li>
+  <li>→ 客厅休息</li>
+  <li>→ 卫生间洗澡</li>
+  <li>→ 卧室睡觉</li>
+</ol>
+
+<p><strong>周末在家：</strong> 一天休息 + 一天出门</p>
+
+<p><strong>做饭频率：</strong> 基本外卖，保持开放心态</p>
+
+<p><strong>来客频率：</strong> 半年2次左右</p>
+
+<p><strong>现有痛点：</strong></p>
+<ul>
+  <li>东西越来越多，越住越小，收纳是核心问题</li>
+  <li>不爱收拾，需要「懒人友好」的收纳设计</li>
+</ul>
+
+<p><strong>睡眠要求：</strong> 不开灯、要隔音、光线可以不全黑</p>
+
+<h2>四、空间需求清单</h2>
+<table>
+  <tr><th>空间</th><th>主要用途</th><th>收纳需求</th><th>特殊需求</th></tr>
+  <tr><td>客厅</td><td>社交+办公+健身+博主拍摄</td><td>储物墙，不要电视柜</td><td>投影预留、要能躺的沙发、干净背景墙+自然光+全身镜+好光源（拍穿搭OOTD）</td></tr>
+  <tr><td>餐厅</td><td>1人为主，偶尔来客</td><td>餐边柜带酒</td><td>开放式厨房</td></tr>
+  <tr><td>厨房</td><td>中厨为主</td><td>—</td><td>开放式、蒸烤箱+洗碗机</td></tr>
+  <tr><td>主卧</td><td>睡眠</td><td>衣帽间（衣服多）</td><td>不要梳妆台、遮光中等、1.8m床</td></tr>
+  <tr><td>次卧</td><td>父母偶尔来住</td><td>—</td><td>普通床，不要变形家具</td></tr>
+  <tr><td>主卫</td><td>洗漱</td><td>镜柜</td><td>干湿分离、智能马桶、不要浴缸</td></tr>
+  <tr><td>客卫</td><td>洗漱</td><td>—</td><td>不干湿分离、蹲便、不要浴缸和镜柜</td></tr>
+  <tr><td>阳台</td><td>休闲+读书角</td><td>—</td><td>—</td></tr>
+  <tr><td>玄关</td><td>换鞋挂衣</td><td>储物柜+次净衣区</td><td>换鞋凳+挂钩</td></tr>
+  <tr><td>书房</td><td>办公+拍摄</td><td>—</td><td>不封闭，和客厅打通、全身镜+好光源（拍穿搭OOTD）</td></tr>
+</table>
+
+<h2>五、风格方向</h2>
+<table>
+  <tr><th width="140">项目</th><th>偏好</th></tr>
+  <tr><td>风格关键词</td><td>韩系现代</td></tr>
+  <tr><td>颜色</td><td>暖色调，奶油白为主 + 木色点缀</td></tr>
+  <tr><td>整体氛围</td><td>温暖治愈，回到家很放松</td></tr>
+  <tr><td>灯光</td><td>看整体搭配（默认无主灯方向）</td></tr>
+  <tr><td>材质</td><td>看搭配（自然材质：棉麻、藤编、实木）</td></tr>
+  <tr><td>不想要的风格</td><td>工业风、暗黑系、过于冰冷的极简</td></tr>
+  <tr><td>智能家居</td><td>部分场景</td></tr>
+</table>
+
+<p><strong>参考图：</strong></p>
+
+<div class="ref-img-section">
+  <div class="ref-img-row">
+    <img src="reference-1.jpg" alt="韩系客厅参考图" style="width:260px;height:180px;object-fit:cover;border-radius:8px;border:1px solid #eee;">
+    <div class="ref-img-desc">
+      <p><strong>喜欢的元素：</strong></p>
+      <span class="tag">奶油白+暖木色调</span>
+      <span class="tag">白色布艺沙发</span>
+      <span class="tag">开放通透空间感</span>
+      <span class="tag">温暖治愈氛围</span>
+    </div>
+  </div>
+</div>
+
+<h2>六、预算分配</h2>
+<table>
+  <tr><th>项目</th><th>预算</th><th>说明</th></tr>
+  <tr><td>总预算</td><td>30万</td><td>用料中等即可，不必最好</td></tr>
+  <tr><td>硬装/软装/家电</td><td>待细分</td><td>后续补充</td></tr>
+  <tr><td>设计费</td><td>待定</td><td>—</td></tr>
+  <tr><td>意外预留（10-15%）</td><td>3-4.5万</td><td>建议保留</td></tr>
+</table>
+<p><strong>预算原则：</strong> 预算不能超；要有设计感，适合自己，不随大流</p>
+
+<h2>七、核心诉求 TOP 5</h2>
+<ol class="top5">
+  <li><strong>收纳充足</strong> — 东西多，必须有系统性收纳，「懒人友好」设计</li>
+  <li><strong>要有设计感</strong> — 适合自己的审美，不随大流</li>
+  <li><strong>拍摄需求</strong> — 干净背景墙 + 自然光 + 穿搭镜 + 好光源，客厅/书房兼顾拍摄功能</li>
+  <li><strong>预算控制</strong> — 不能太超，用料中等即可</li>
+  <li><strong>环保</strong> — 材料要环保</li>
+</ol>
+
+<h2>八、待确认项</h2>
+<div class="pending">
+  <ul>
+    <li>预算硬装/软装/家电具体拆分</li>
+    <li>省预算的地方和不能妥协的地方（后续补充）</li>
+    <li>宠物预留（未来可能养）</li>
+  </ul>
+</div>
+
+</body>
+</html>
